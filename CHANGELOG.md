@@ -2,7 +2,7 @@
 
 *Riwayat lengkap pembaruan teknis dan catatan sinkronisasi multi-agent untuk **Eka Dashboard** (`web_server`). Dipisahkan dari `README.md` agar halaman utama repositori tetap ringkas dan mudah dipindai.*
 
-## v1.4.0 — Current Release
+## [v1.4.0](https://github.com/recode-project/web_server/releases/tag/v1.4.0) — Current Release
 
 1. **Perombakan Total Modul Jaringan / Network Manager (`/network`):**
    - Mengubah tampilan kaku menjadi UI Glassmorphism modern terbagi dalam 4 Tab Navigasi:
